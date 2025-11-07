@@ -24,7 +24,7 @@ for num in filled_seq:
         removed_seq.append(num)
 
 print("Sequence after removing elements: ", removed_seq)
-
+print(removed_seq)
 # Adding 
 print("\nAdding Elements \n")
 num_to_add = input("Enter the elements to add   +- (Speretated by \'space\'): ").split()
